@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "AetherMind: Bilingual Arena",
+  "version": "1.0",
+  "description": "English/Spanish & Math arcade battle arena! Answer questions to charge Aether Mana and defeat your rival.",
+  "permissions": ["storage"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "AetherMind"
+  }
+}
